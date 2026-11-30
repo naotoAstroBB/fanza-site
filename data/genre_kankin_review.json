@@ -82879,6 +82879,10 @@
         "iteminfo": {
           "genre": [
             {
+              "id": 6995,
+              "name": "妄想族"
+            },
+            {
               "id": 79015,
               "name": "4K"
             },
@@ -82905,10 +82909,6 @@
             {
               "id": 4024,
               "name": "素人"
-            },
-            {
-              "id": 6995,
-              "name": "妄想族"
             }
           ],
           "series": [
@@ -105958,6 +105958,10 @@
         "iteminfo": {
           "genre": [
             {
+              "id": 6995,
+              "name": "妄想族"
+            },
+            {
               "id": 6533,
               "name": "ハイビジョン"
             },
@@ -105976,10 +105980,6 @@
             {
               "id": 4024,
               "name": "素人"
-            },
-            {
-              "id": 6995,
-              "name": "妄想族"
             }
           ],
           "series": [
@@ -121179,6 +121179,14 @@
         "iteminfo": {
           "genre": [
             {
+              "id": 6548,
+              "name": "独占配信"
+            },
+            {
+              "id": 6995,
+              "name": "妄想族"
+            },
+            {
               "id": 79015,
               "name": "4K"
             },
@@ -121217,14 +121225,6 @@
             {
               "id": 4024,
               "name": "素人"
-            },
-            {
-              "id": 6995,
-              "name": "妄想族"
-            },
-            {
-              "id": 6548,
-              "name": "独占配信"
             }
           ],
           "series": [
@@ -160034,33 +160034,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "680",
+                "price": "476",
                 "list_price": "680"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "680",
+                "price": "476",
                 "list_price": "680"
               },
               {
                 "type": "androiddl",
-                "price": "680",
+                "price": "476",
                 "list_price": "680"
               }
             ]
@@ -160132,7 +160132,14 @@
               "name": "みんなのキカタン"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-01 00:00:00",
+            "date_end": "2026-12-01 23:59:59",
+            "title": "日替わりセール☆"
+          }
+        ]
       },
       {
         "service_code": "digital",

@@ -3901,29 +3901,34 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "2980~",
-          "list_price": "2980~",
+          "price": "780~",
+          "list_price": "780~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "3480",
-                "list_price": "3480"
+                "price": "1980",
+                "list_price": "1980"
               },
               {
                 "type": "download",
-                "price": "2980",
-                "list_price": "2980"
+                "price": "1480",
+                "list_price": "1480"
+              },
+              {
+                "type": "stream",
+                "price": "780",
+                "list_price": "780"
               },
               {
                 "type": "iosdl",
-                "price": "2980",
-                "list_price": "2980"
+                "price": "1480",
+                "list_price": "1480"
               },
               {
                 "type": "androiddl",
-                "price": "2980",
-                "list_price": "2980"
+                "price": "1480",
+                "list_price": "1480"
               }
             ]
           }

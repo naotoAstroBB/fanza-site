@@ -109,16 +109,16 @@
         "iteminfo": {
           "genre": [
             {
+              "id": 6012,
+              "name": "4時間以上作品"
+            },
+            {
               "id": 6533,
               "name": "ハイビジョン"
             },
             {
               "id": 6548,
               "name": "独占配信"
-            },
-            {
-              "id": 6012,
-              "name": "4時間以上作品"
             },
             {
               "id": 4111,
@@ -3492,28 +3492,28 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "686~",
+          "price": "980~",
           "list_price": "980~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "1036",
+                "price": "1480",
                 "list_price": "1480"
               },
               {
                 "type": "download",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               }
             ]
@@ -3620,14 +3620,7 @@
               "name": "MAX-A"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "マックスエー他30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -4195,33 +4188,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "693~",
+          "price": "990~",
           "list_price": "990~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "1386",
+                "price": "1980",
                 "list_price": "1980"
               },
               {
                 "type": "stream",
-                "price": "693",
+                "price": "990",
                 "list_price": "990"
               },
               {
                 "type": "hd",
-                "price": "1715",
+                "price": "2450",
                 "list_price": "2450"
               },
               {
                 "type": "iosdl",
-                "price": "1386",
+                "price": "1980",
                 "list_price": "1980"
               },
               {
                 "type": "androiddl",
-                "price": "1386",
+                "price": "1980",
                 "list_price": "1980"
               }
             ]
@@ -4500,14 +4493,7 @@
               "name": "BAZOOKA（バズーカ）"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "ブランドストア30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -10031,33 +10017,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "350~",
+          "price": "500~",
           "list_price": "500~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "890",
+                "price": "1270",
                 "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               },
               {
                 "type": "stream",
-                "price": "350",
+                "price": "500",
                 "list_price": "500"
               },
               {
                 "type": "iosdl",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               },
               {
                 "type": "androiddl",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               }
             ]
@@ -10148,14 +10134,7 @@
               "name": "MAX-A"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "ブランドストア30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -10862,28 +10841,28 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "500~",
+          "price": "350~",
           "list_price": "500~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "500",
+                "price": "350",
                 "list_price": "500"
               },
               {
                 "type": "iosdl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               }
             ]
@@ -11050,7 +11029,14 @@
               "name": "----"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -17141,29 +17127,34 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "2180~",
-          "list_price": "2180~",
+          "price": "500~",
+          "list_price": "500~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "2680",
-                "list_price": "2680"
+                "price": "1680",
+                "list_price": "1680"
               },
               {
                 "type": "download",
-                "price": "2180",
-                "list_price": "2180"
+                "price": "1180",
+                "list_price": "1180"
+              },
+              {
+                "type": "stream",
+                "price": "500",
+                "list_price": "500"
               },
               {
                 "type": "iosdl",
-                "price": "2180",
-                "list_price": "2180"
+                "price": "1180",
+                "list_price": "1180"
               },
               {
                 "type": "androiddl",
-                "price": "2180",
-                "list_price": "2180"
+                "price": "1180",
+                "list_price": "1180"
               }
             ]
           }
@@ -20528,33 +20519,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "500~",
+          "price": "350~",
           "list_price": "500~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "500",
+                "price": "350",
                 "list_price": "500"
               },
               {
                 "type": "hd",
-                "price": "1480",
+                "price": "1036",
                 "list_price": "1480"
               },
               {
                 "type": "iosdl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               }
             ]
@@ -20659,7 +20650,14 @@
               "name": "桃太郎プレミアムベスト"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "桃太郎映像出版30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -22474,28 +22472,28 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "500~",
+          "price": "350~",
           "list_price": "500~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "500",
+                "price": "350",
                 "list_price": "500"
               },
               {
                 "type": "iosdl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               }
             ]
@@ -22809,7 +22807,14 @@
               "name": "----"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -40269,33 +40274,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -40399,7 +40404,14 @@
               "name": "桃太郎プレミアムベスト"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "桃太郎映像出版30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -43276,33 +43288,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -43429,7 +43441,14 @@
               "name": "----"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -46788,33 +46807,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "310~",
+          "price": "217~",
           "list_price": "310~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "1490",
+                "price": "1043",
                 "list_price": "1490"
               },
               {
                 "type": "download",
-                "price": "1190",
+                "price": "833",
                 "list_price": "1190"
               },
               {
                 "type": "stream",
-                "price": "310",
+                "price": "217",
                 "list_price": "310"
               },
               {
                 "type": "iosdl",
-                "price": "1190",
+                "price": "833",
                 "list_price": "1190"
               },
               {
                 "type": "androiddl",
-                "price": "1190",
+                "price": "833",
                 "list_price": "1190"
               }
             ]
@@ -47047,7 +47066,14 @@
               "name": "ノースキンズ"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "SODグループ30％OFF第2弾"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -48874,20 +48900,20 @@
         "iteminfo": {
           "genre": [
             {
-              "id": 6533,
-              "name": "ハイビジョン"
-            },
-            {
-              "id": 6003,
-              "name": "ベスト・総集編"
+              "id": 1027,
+              "name": "美少女"
             },
             {
               "id": 6164,
               "name": "ビッチ"
             },
             {
-              "id": 1027,
-              "name": "美少女"
+              "id": 6003,
+              "name": "ベスト・総集編"
+            },
+            {
+              "id": 6533,
+              "name": "ハイビジョン"
             }
           ],
           "series": [
@@ -50492,33 +50518,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -50664,7 +50690,14 @@
               "name": "桃太郎プレミアムベスト"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "桃太郎映像出版30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -52363,38 +52396,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1480",
+                "price": "1036",
                 "list_price": "1480"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -52736,7 +52769,14 @@
               "name": "----"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -55642,33 +55682,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -55783,7 +55823,14 @@
               "name": "桃太郎プレミアムベスト"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "桃太郎映像出版30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -66728,38 +66775,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "476",
+                "price": "680",
                 "list_price": "680"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1036",
+                "price": "1480",
                 "list_price": "1480"
               },
               {
                 "type": "hd",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "476",
+                "price": "680",
                 "list_price": "680"
               },
               {
                 "type": "androiddl",
-                "price": "476",
+                "price": "680",
                 "list_price": "680"
               }
             ]
@@ -66874,14 +66921,7 @@
               "name": "かぐや姫Pt"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -66983,36 +67023,36 @@
         "iteminfo": {
           "genre": [
             {
-              "id": 5022,
-              "name": "3P・4P"
-            },
-            {
-              "id": 2001,
-              "name": "巨乳"
-            },
-            {
-              "id": 1031,
-              "name": "痴女"
-            },
-            {
-              "id": 5001,
-              "name": "中出し"
-            },
-            {
-              "id": 4106,
-              "name": "騎乗位"
-            },
-            {
-              "id": 6548,
-              "name": "独占配信"
+              "id": 6012,
+              "name": "4時間以上作品"
             },
             {
               "id": 6533,
               "name": "ハイビジョン"
             },
             {
-              "id": 6012,
-              "name": "4時間以上作品"
+              "id": 6548,
+              "name": "独占配信"
+            },
+            {
+              "id": 4106,
+              "name": "騎乗位"
+            },
+            {
+              "id": 5001,
+              "name": "中出し"
+            },
+            {
+              "id": 1031,
+              "name": "痴女"
+            },
+            {
+              "id": 2001,
+              "name": "巨乳"
+            },
+            {
+              "id": 5022,
+              "name": "3P・4P"
             }
           ],
           "series": [
@@ -69827,114 +69867,54 @@
               "ruby": "あやみつき"
             },
             {
-              "id": 1061346,
-              "name": "加賀美さら",
-              "ruby": "かがみさら"
+              "id": 1006606,
+              "name": "蘭々",
+              "ruby": "らんらん"
             },
             {
-              "id": 1071048,
-              "name": "水原みその",
-              "ruby": "みずはらみその"
+              "id": 1078009,
+              "name": "都月るいさ",
+              "ruby": "とつきるいさ"
             },
             {
-              "id": 1060961,
-              "name": "清宮すず",
-              "ruby": "きよみやすず"
+              "id": 1045817,
+              "name": "八尋麻衣",
+              "ruby": "やひろまい"
             },
             {
-              "id": 1051299,
-              "name": "西野たえ",
-              "ruby": "にしのたえ"
+              "id": 1061535,
+              "name": "永愛",
+              "ruby": "とあ"
             },
             {
-              "id": 1021316,
-              "name": "川菜美鈴",
-              "ruby": "かわなみすず"
+              "id": 1064394,
+              "name": "雨宮もな",
+              "ruby": "あめみやもな"
             },
             {
-              "id": 1035377,
-              "name": "川崎亜里沙",
-              "ruby": "かわさきありさ"
+              "id": 1059802,
+              "name": "羽生アリサ（羽生ありさ）",
+              "ruby": "はにゅうありさ"
             },
             {
-              "id": 1059308,
-              "name": "浅見レナ",
-              "ruby": "あさみれな"
+              "id": 1084337,
+              "name": "羽月乃蒼",
+              "ruby": "はるなのあ"
             },
             {
-              "id": 1016110,
-              "name": "倉多まお",
-              "ruby": "くらたまお"
+              "id": 1051008,
+              "name": "稲場るか",
+              "ruby": "いなばるか"
             },
             {
-              "id": 1061586,
-              "name": "森日向子",
-              "ruby": "もりひなこ"
+              "id": 1051877,
+              "name": "逢見リカ",
+              "ruby": "あいみりか"
             },
             {
-              "id": 1038712,
-              "name": "佐藤ののか（加藤ももか）",
-              "ruby": "さとうののか（かとうももか）"
-            },
-            {
-              "id": 1037168,
-              "name": "松本菜奈実",
-              "ruby": "まつもとななみ"
-            },
-            {
-              "id": 1050542,
-              "name": "乃木蛍",
-              "ruby": "のぎほたる"
-            },
-            {
-              "id": 1048046,
-              "name": "深田結梨",
-              "ruby": "ふかだゆうり"
-            },
-            {
-              "id": 1038396,
-              "name": "宮沢ちはる",
-              "ruby": "みやざわちはる"
-            },
-            {
-              "id": 1052865,
-              "name": "古賀まつな",
-              "ruby": "こがまつな"
-            },
-            {
-              "id": 1033238,
-              "name": "笹倉杏",
-              "ruby": "ささくらあん"
-            },
-            {
-              "id": 1052249,
-              "name": "七瀬もな",
-              "ruby": "ななせもな"
-            },
-            {
-              "id": 1049172,
-              "name": "若宮穂乃",
-              "ruby": "わかみやほの"
-            },
-            {
-              "id": 1053857,
-              "name": "小梅えな",
-              "ruby": "こうめえな"
-            },
-            {
-              "id": 1043753,
-              "name": "倉木しおり",
-              "ruby": "くらきしおり"
-            },
-            {
-              "id": 1060480,
-              "name": "田中ねね",
-              "ruby": "たなかねね"
-            },
-            {
-              "id": 1036352,
-              "name": "新村あかり",
-              "ruby": "にいむらあかり"
+              "id": 1042596,
+              "name": "八乃つばさ",
+              "ruby": "はちのつばさ"
             },
             {
               "id": 1044099,
@@ -69947,39 +69927,9 @@
               "ruby": "ひめさきはな"
             },
             {
-              "id": 1070448,
-              "name": "百永さりな",
-              "ruby": "ももながさりな"
-            },
-            {
-              "id": 1063674,
-              "name": "百瀬あすか",
-              "ruby": "ももせあすか"
-            },
-            {
-              "id": 1067213,
-              "name": "氷堂りりあ",
-              "ruby": "ひょうどうりりあ"
-            },
-            {
-              "id": 1016525,
-              "name": "浜崎真緒",
-              "ruby": "はまさきまお"
-            },
-            {
-              "id": 1043832,
-              "name": "宝田もなみ",
-              "ruby": "たからだもなみ"
-            },
-            {
-              "id": 1042462,
-              "name": "豊中アリス",
-              "ruby": "とよなかありす"
-            },
-            {
-              "id": 1065327,
-              "name": "有岡みう",
-              "ruby": "ありおかみう"
+              "id": 1060141,
+              "name": "木下ひまり（花沢ひまり）",
+              "ruby": "きのしたひまり（はなざわひまり）"
             },
             {
               "id": 1017135,
@@ -69987,19 +69937,39 @@
               "ruby": "すずきまゆ"
             },
             {
-              "id": 1042596,
-              "name": "八乃つばさ",
-              "ruby": "はちのつばさ"
+              "id": 1065327,
+              "name": "有岡みう",
+              "ruby": "ありおかみう"
             },
             {
-              "id": 1006606,
-              "name": "蘭々",
-              "ruby": "らんらん"
+              "id": 1042462,
+              "name": "豊中アリス",
+              "ruby": "とよなかありす"
             },
             {
-              "id": 1052930,
-              "name": "吉根ゆりあ",
-              "ruby": "よしねゆりあ"
+              "id": 1043832,
+              "name": "宝田もなみ",
+              "ruby": "たからだもなみ"
+            },
+            {
+              "id": 1016525,
+              "name": "浜崎真緒",
+              "ruby": "はまさきまお"
+            },
+            {
+              "id": 1067213,
+              "name": "氷堂りりあ",
+              "ruby": "ひょうどうりりあ"
+            },
+            {
+              "id": 1063674,
+              "name": "百瀬あすか",
+              "ruby": "ももせあすか"
+            },
+            {
+              "id": 1070448,
+              "name": "百永さりな",
+              "ruby": "ももながさりな"
             },
             {
               "id": 1041106,
@@ -70007,49 +69977,119 @@
               "ruby": "まなかみちる"
             },
             {
-              "id": 1051877,
-              "name": "逢見リカ",
-              "ruby": "あいみりか"
+              "id": 1052930,
+              "name": "吉根ゆりあ",
+              "ruby": "よしねゆりあ"
             },
             {
-              "id": 1051008,
-              "name": "稲場るか",
-              "ruby": "いなばるか"
+              "id": 1036352,
+              "name": "新村あかり",
+              "ruby": "にいむらあかり"
             },
             {
-              "id": 1084337,
-              "name": "羽月乃蒼",
-              "ruby": "はるなのあ"
+              "id": 1038712,
+              "name": "佐藤ののか（加藤ももか）",
+              "ruby": "さとうののか（かとうももか）"
             },
             {
-              "id": 1059802,
-              "name": "羽生アリサ（羽生ありさ）",
-              "ruby": "はにゅうありさ"
+              "id": 1037168,
+              "name": "松本菜奈実",
+              "ruby": "まつもとななみ"
             },
             {
-              "id": 1064394,
-              "name": "雨宮もな",
-              "ruby": "あめみやもな"
+              "id": 1053857,
+              "name": "小梅えな",
+              "ruby": "こうめえな"
             },
             {
-              "id": 1061535,
-              "name": "永愛",
-              "ruby": "とあ"
+              "id": 1049172,
+              "name": "若宮穂乃",
+              "ruby": "わかみやほの"
             },
             {
-              "id": 1045817,
-              "name": "八尋麻衣",
-              "ruby": "やひろまい"
+              "id": 1052249,
+              "name": "七瀬もな",
+              "ruby": "ななせもな"
             },
             {
-              "id": 1078009,
-              "name": "都月るいさ",
-              "ruby": "とつきるいさ"
+              "id": 1033238,
+              "name": "笹倉杏",
+              "ruby": "ささくらあん"
             },
             {
-              "id": 1060141,
-              "name": "木下ひまり（花沢ひまり）",
-              "ruby": "きのしたひまり（はなざわひまり）"
+              "id": 1052865,
+              "name": "古賀まつな",
+              "ruby": "こがまつな"
+            },
+            {
+              "id": 1038396,
+              "name": "宮沢ちはる",
+              "ruby": "みやざわちはる"
+            },
+            {
+              "id": 1048046,
+              "name": "深田結梨",
+              "ruby": "ふかだゆうり"
+            },
+            {
+              "id": 1061586,
+              "name": "森日向子",
+              "ruby": "もりひなこ"
+            },
+            {
+              "id": 1061346,
+              "name": "加賀美さら",
+              "ruby": "かがみさら"
+            },
+            {
+              "id": 1060480,
+              "name": "田中ねね",
+              "ruby": "たなかねね"
+            },
+            {
+              "id": 1043753,
+              "name": "倉木しおり",
+              "ruby": "くらきしおり"
+            },
+            {
+              "id": 1016110,
+              "name": "倉多まお",
+              "ruby": "くらたまお"
+            },
+            {
+              "id": 1059308,
+              "name": "浅見レナ",
+              "ruby": "あさみれな"
+            },
+            {
+              "id": 1035377,
+              "name": "川崎亜里沙",
+              "ruby": "かわさきありさ"
+            },
+            {
+              "id": 1021316,
+              "name": "川菜美鈴",
+              "ruby": "かわなみすず"
+            },
+            {
+              "id": 1051299,
+              "name": "西野たえ",
+              "ruby": "にしのたえ"
+            },
+            {
+              "id": 1060961,
+              "name": "清宮すず",
+              "ruby": "きよみやすず"
+            },
+            {
+              "id": 1071048,
+              "name": "水原みその",
+              "ruby": "みずはらみその"
+            },
+            {
+              "id": 1050542,
+              "name": "乃木蛍",
+              "ruby": "のぎほたる"
             }
           ],
           "label": [
@@ -70513,33 +70553,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -70607,7 +70647,14 @@
               "name": "LOTUS"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "h.m.p他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -73863,33 +73910,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "150~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "1180",
+                "price": "590",
                 "list_price": "1180"
               },
               {
                 "type": "download",
-                "price": "780",
+                "price": "390",
                 "list_price": "780"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "150",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "780",
+                "price": "390",
                 "list_price": "780"
               },
               {
                 "type": "androiddl",
-                "price": "780",
+                "price": "390",
                 "list_price": "780"
               }
             ]
@@ -74098,7 +74145,14 @@
               "name": "WANZ"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 10:00:00",
+            "date_end": "2026-12-04 09:59:59",
+            "title": "中出し50％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -76007,38 +76061,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "4k",
-                "price": "1239",
+                "price": "1770",
                 "list_price": "1770"
               },
               {
                 "type": "hd",
-                "price": "890",
+                "price": "1270",
                 "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               }
             ]
@@ -76136,14 +76190,7 @@
               "name": "SEX Agent"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -78289,33 +78336,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "150~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "1180",
+                "price": "590",
                 "list_price": "1180"
               },
               {
                 "type": "download",
-                "price": "780",
+                "price": "390",
                 "list_price": "780"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "150",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "780",
+                "price": "390",
                 "list_price": "780"
               },
               {
                 "type": "androiddl",
-                "price": "780",
+                "price": "390",
                 "list_price": "780"
               }
             ]
@@ -78379,7 +78426,14 @@
               "name": "ダスッ！"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 10:00:00",
+            "date_end": "2026-12-04 09:59:59",
+            "title": "中出し50％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -78686,38 +78740,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "476",
+                "price": "680",
                 "list_price": "680"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1036",
+                "price": "1480",
                 "list_price": "1480"
               },
               {
                 "type": "hd",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "476",
+                "price": "680",
                 "list_price": "680"
               },
               {
                 "type": "androiddl",
-                "price": "476",
+                "price": "680",
                 "list_price": "680"
               }
             ]
@@ -78836,14 +78890,7 @@
               "name": "かぐや姫Pt"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -82337,8 +82384,8 @@
         "title": "美しさとエロス！着飾る魅力は超ド級！SEXYランジェリー美女50人 PREMIUM BEST",
         "volume": "241",
         "review": {
-          "count": 29,
-          "average": "3.72"
+          "count": 30,
+          "average": "3.73"
         },
         "URL": "https://video.dmm.co.jp/av/content/?id=mdbk00339",
         "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmdbk00339&af_id=saaaaaaya-990&ch=api",
@@ -83081,33 +83128,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -83172,7 +83219,14 @@
               "name": "h.m.p"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "h.m.p他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -83410,33 +83464,33 @@
           }
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -83506,14 +83560,7 @@
               "name": "媚薬マッサージ"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "SODグループ30％OFF第1弾"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -83595,28 +83642,28 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -83920,7 +83967,14 @@
               "name": "セレブの友"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -86222,33 +86276,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -86368,7 +86422,14 @@
               "name": "桃太郎プレミアムベスト"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "桃太郎映像出版30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -94887,33 +94948,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               },
               {
                 "type": "download",
-                "price": "336",
+                "price": "480",
                 "list_price": "480"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "336",
+                "price": "480",
                 "list_price": "480"
               },
               {
                 "type": "androiddl",
-                "price": "336",
+                "price": "480",
                 "list_price": "480"
               }
             ]
@@ -95073,14 +95134,7 @@
               "name": "FOCUS"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -95156,33 +95210,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "890",
+                "price": "1270",
                 "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               }
             ]
@@ -95256,14 +95310,7 @@
               "name": "痴人"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -96299,33 +96346,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -96429,7 +96476,14 @@
               "name": "桃太郎プレミアムベスト"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "桃太郎映像出版30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -98175,28 +98229,28 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -98354,7 +98408,14 @@
               "name": "セレブの友"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -100901,33 +100962,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               },
               {
                 "type": "download",
-                "price": "336",
+                "price": "480",
                 "list_price": "480"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "336",
+                "price": "480",
                 "list_price": "480"
               },
               {
                 "type": "androiddl",
-                "price": "336",
+                "price": "480",
                 "list_price": "480"
               }
             ]
@@ -101268,14 +101329,7 @@
               "name": "FOCUS"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -105401,33 +105455,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -105635,14 +105689,7 @@
               "name": "ボニータ/妄想族"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -106712,33 +106759,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "680",
+                "price": "476",
                 "list_price": "680"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "680",
+                "price": "476",
                 "list_price": "680"
               },
               {
                 "type": "androiddl",
-                "price": "680",
+                "price": "476",
                 "list_price": "680"
               }
             ]
@@ -106809,7 +106856,14 @@
               "name": "h.m.p"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "h.m.p他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -107171,36 +107225,36 @@
         "iteminfo": {
           "genre": [
             {
-              "id": 6533,
-              "name": "ハイビジョン"
-            },
-            {
-              "id": 6548,
-              "name": "独占配信"
-            },
-            {
-              "id": 6003,
-              "name": "ベスト・総集編"
-            },
-            {
-              "id": 6958,
-              "name": "バック"
-            },
-            {
-              "id": 5001,
-              "name": "中出し"
-            },
-            {
-              "id": 2006,
-              "name": "スレンダー"
+              "id": 2001,
+              "name": "巨乳"
             },
             {
               "id": 5016,
               "name": "潮吹き"
             },
             {
-              "id": 2001,
-              "name": "巨乳"
+              "id": 2006,
+              "name": "スレンダー"
+            },
+            {
+              "id": 5001,
+              "name": "中出し"
+            },
+            {
+              "id": 6958,
+              "name": "バック"
+            },
+            {
+              "id": 6003,
+              "name": "ベスト・総集編"
+            },
+            {
+              "id": 6548,
+              "name": "独占配信"
+            },
+            {
+              "id": 6533,
+              "name": "ハイビジョン"
             }
           ],
           "maker": [
@@ -109713,33 +109767,33 @@
           }
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               },
               {
                 "type": "download",
-                "price": "336",
+                "price": "480",
                 "list_price": "480"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "336",
+                "price": "480",
                 "list_price": "480"
               },
               {
                 "type": "androiddl",
-                "price": "336",
+                "price": "480",
                 "list_price": "480"
               }
             ]
@@ -110020,14 +110074,7 @@
               "name": "FOCUS"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -110270,38 +110317,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1480",
+                "price": "1036",
                 "list_price": "1480"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -110424,7 +110471,14 @@
               "name": "セレブの友"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -110494,38 +110548,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "4k",
-                "price": "1239",
+                "price": "1770",
                 "list_price": "1770"
               },
               {
                 "type": "hd",
-                "price": "890",
+                "price": "1270",
                 "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               }
             ]
@@ -110623,14 +110677,7 @@
               "name": "SEX Agent"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -112711,33 +112758,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -112822,14 +112869,7 @@
               "name": "Calen"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "マックスエー他30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -112903,33 +112943,33 @@
           }
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               },
               {
                 "type": "download",
-                "price": "336",
+                "price": "480",
                 "list_price": "480"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "336",
+                "price": "480",
                 "list_price": "480"
               },
               {
                 "type": "androiddl",
-                "price": "336",
+                "price": "480",
                 "list_price": "480"
               }
             ]
@@ -113140,14 +113180,7 @@
               "name": "FOCUS"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -114339,38 +114372,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1239",
+                "price": "1770",
                 "list_price": "1770"
               },
               {
                 "type": "hd",
-                "price": "890",
+                "price": "1270",
                 "list_price": "1270"
               },
               {
                 "type": "iosdl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               }
             ]
@@ -114455,14 +114488,7 @@
               "name": "SEX Agent"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -114544,38 +114570,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1239",
+                "price": "1770",
                 "list_price": "1770"
               },
               {
                 "type": "hd",
-                "price": "890",
+                "price": "1270",
                 "list_price": "1270"
               },
               {
                 "type": "iosdl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               }
             ]
@@ -114673,14 +114699,7 @@
               "name": "SEX Agent"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -119272,33 +119291,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -119485,14 +119504,7 @@
               "name": "卍GROUP"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "JET映像他30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -120477,38 +120489,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1480",
+                "price": "1036",
                 "list_price": "1480"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -120641,7 +120653,14 @@
               "name": "セレブの友"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -122514,33 +122533,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -122610,7 +122629,14 @@
               "name": "若桃"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "桃太郎映像出版30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -124175,33 +124201,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "890",
+                "price": "1270",
                 "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               }
             ]
@@ -124269,14 +124295,7 @@
               "name": "犬/妄想族"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -125332,33 +125351,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -125441,14 +125460,7 @@
               "name": "卍GROUP"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "JET映像他30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -127445,33 +127457,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -127536,7 +127548,14 @@
               "name": "h.m.p"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "h.m.p他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -130430,33 +130449,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "1036~",
+          "price": "1480~",
           "list_price": "1480~",
           "deliveries": {
             "delivery": [
               {
                 "type": "4k",
-                "price": "1736",
+                "price": "2480",
                 "list_price": "2480"
               },
               {
                 "type": "hd",
-                "price": "1386",
+                "price": "1980",
                 "list_price": "1980"
               },
               {
                 "type": "download",
-                "price": "1036",
+                "price": "1480",
                 "list_price": "1480"
               },
               {
                 "type": "iosdl",
-                "price": "1036",
+                "price": "1480",
                 "list_price": "1480"
               },
               {
                 "type": "androiddl",
-                "price": "1036",
+                "price": "1480",
                 "list_price": "1480"
               }
             ]
@@ -130523,14 +130542,7 @@
               "name": "How to学園"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -130612,38 +130624,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1480",
+                "price": "1036",
                 "list_price": "1480"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -130776,7 +130788,14 @@
               "name": "セレブの友"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -131363,33 +131382,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "150~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "490",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "340",
+                "price": "680",
                 "list_price": "680"
               },
               {
                 "type": "stream",
-                "price": "150",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "340",
+                "price": "680",
                 "list_price": "680"
               },
               {
                 "type": "androiddl",
-                "price": "340",
+                "price": "680",
                 "list_price": "680"
               }
             ]
@@ -131451,14 +131470,7 @@
               "name": "OPPAI"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-30 10:00:00",
-            "date_end": "2026-12-02 09:59:59",
-            "title": "中出し50％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -131718,38 +131730,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1480",
+                "price": "1036",
                 "list_price": "1480"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -131812,7 +131824,14 @@
               "name": "セレブの友"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -133636,116 +133655,6 @@
               "ruby": "たちばなめありー"
             },
             {
-              "id": 1066231,
-              "name": "川北メイサ",
-              "ruby": "かわきためいさ"
-            },
-            {
-              "id": 1060671,
-              "name": "宮崎リン",
-              "ruby": "みやざきりん"
-            },
-            {
-              "id": 1069952,
-              "name": "新井リマ",
-              "ruby": "あらいりま"
-            },
-            {
-              "id": 1062721,
-              "name": "樋口みつは",
-              "ruby": "ひぐちみつは"
-            },
-            {
-              "id": 1069533,
-              "name": "広瀬みつき",
-              "ruby": "ひろせみつき"
-            },
-            {
-              "id": 1064143,
-              "name": "沙月恵奈",
-              "ruby": "さつきえな"
-            },
-            {
-              "id": 1068671,
-              "name": "北野未奈",
-              "ruby": "きたのみな"
-            },
-            {
-              "id": 1067117,
-              "name": "早見なな",
-              "ruby": "はやみなな"
-            },
-            {
-              "id": 1053029,
-              "name": "永野いち夏",
-              "ruby": "ながのいちか"
-            },
-            {
-              "id": 1061659,
-              "name": "姫咲はな",
-              "ruby": "ひめさきはな"
-            },
-            {
-              "id": 1044099,
-              "name": "美園和花",
-              "ruby": "みそのわか"
-            },
-            {
-              "id": 1060018,
-              "name": "日向理名",
-              "ruby": "ひなたりな"
-            },
-            {
-              "id": 1066778,
-              "name": "本田瞳",
-              "ruby": "ほんだひとみ"
-            },
-            {
-              "id": 1069131,
-              "name": "三尾めぐ",
-              "ruby": "みおめぐ"
-            },
-            {
-              "id": 1061586,
-              "name": "森日向子",
-              "ruby": "もりひなこ"
-            },
-            {
-              "id": 1058115,
-              "name": "花音うらら",
-              "ruby": "かのんうらら"
-            },
-            {
-              "id": 1050080,
-              "name": "笠木いちか",
-              "ruby": "かさぎいちか"
-            },
-            {
-              "id": 1049032,
-              "name": "岬あずさ",
-              "ruby": "みさきあずさ"
-            },
-            {
-              "id": 1053256,
-              "name": "奏音かのん",
-              "ruby": "かなでかのん"
-            },
-            {
-              "id": 1049172,
-              "name": "若宮穂乃",
-              "ruby": "わかみやほの"
-            },
-            {
-              "id": 1044544,
-              "name": "一条みお",
-              "ruby": "いちじょうみお"
-            },
-            {
-              "id": 1049908,
-              "name": "渚みつき",
-              "ruby": "なぎさみつき"
-            },
-            {
               "id": 1056460,
               "name": "辻井ほのか",
               "ruby": "つじいほのか"
@@ -133771,9 +133680,119 @@
               "ruby": "のぎほたる"
             },
             {
+              "id": 1049908,
+              "name": "渚みつき",
+              "ruby": "なぎさみつき"
+            },
+            {
+              "id": 1044544,
+              "name": "一条みお",
+              "ruby": "いちじょうみお"
+            },
+            {
+              "id": 1049172,
+              "name": "若宮穂乃",
+              "ruby": "わかみやほの"
+            },
+            {
+              "id": 1053256,
+              "name": "奏音かのん",
+              "ruby": "かなでかのん"
+            },
+            {
+              "id": 1049032,
+              "name": "岬あずさ",
+              "ruby": "みさきあずさ"
+            },
+            {
+              "id": 1050080,
+              "name": "笠木いちか",
+              "ruby": "かさぎいちか"
+            },
+            {
+              "id": 1058115,
+              "name": "花音うらら",
+              "ruby": "かのんうらら"
+            },
+            {
+              "id": 1061586,
+              "name": "森日向子",
+              "ruby": "もりひなこ"
+            },
+            {
               "id": 1061347,
               "name": "宇流木さら",
               "ruby": "うるきさら"
+            },
+            {
+              "id": 1069131,
+              "name": "三尾めぐ",
+              "ruby": "みおめぐ"
+            },
+            {
+              "id": 1044099,
+              "name": "美園和花",
+              "ruby": "みそのわか"
+            },
+            {
+              "id": 1061659,
+              "name": "姫咲はな",
+              "ruby": "ひめさきはな"
+            },
+            {
+              "id": 1053029,
+              "name": "永野いち夏",
+              "ruby": "ながのいちか"
+            },
+            {
+              "id": 1067117,
+              "name": "早見なな",
+              "ruby": "はやみなな"
+            },
+            {
+              "id": 1068671,
+              "name": "北野未奈",
+              "ruby": "きたのみな"
+            },
+            {
+              "id": 1064143,
+              "name": "沙月恵奈",
+              "ruby": "さつきえな"
+            },
+            {
+              "id": 1069533,
+              "name": "広瀬みつき",
+              "ruby": "ひろせみつき"
+            },
+            {
+              "id": 1062721,
+              "name": "樋口みつは",
+              "ruby": "ひぐちみつは"
+            },
+            {
+              "id": 1069952,
+              "name": "新井リマ",
+              "ruby": "あらいりま"
+            },
+            {
+              "id": 1060671,
+              "name": "宮崎リン",
+              "ruby": "みやざきりん"
+            },
+            {
+              "id": 1066231,
+              "name": "川北メイサ",
+              "ruby": "かわきためいさ"
+            },
+            {
+              "id": 1060018,
+              "name": "日向理名",
+              "ruby": "ひなたりな"
+            },
+            {
+              "id": 1066778,
+              "name": "本田瞳",
+              "ruby": "ほんだひとみ"
             },
             {
               "id": 1046013,
@@ -138333,151 +138352,6 @@
         "floor_code": "videoa",
         "floor_name": "ビデオ",
         "category_name": "ビデオ (動画)",
-        "content_id": "13dsvr01025",
-        "product_id": "13dsvr01025",
-        "title": "【VR】《領域展開/地面特化×天井特化》究極3P密着サンドイッチセックス。ヤリマンギャル達に前後左右に完全包囲され射精してもやめてもらえない絶頂射精OCEAN 渚みつき×百永さりな",
-        "volume": "132",
-        "review": {
-          "count": 12,
-          "average": "4.00"
-        },
-        "URL": "https://video.dmm.co.jp/av/content/?id=13dsvr01025",
-        "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D13dsvr01025&af_id=saaaaaaya-990&ch=api",
-        "imageURL": {
-          "large": "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025pl.jpg",
-          "small": "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025ps.jpg",
-          "list": "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025pt.jpg"
-        },
-        "sampleImageURL": {
-          "sample_s": {
-            "image": [
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025-1.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025-2.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025-3.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025-4.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025-5.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025-6.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025-7.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025-8.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025-9.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025-10.jpg"
-            ]
-          },
-          "sample_l": {
-            "image": [
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025jp-1.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025jp-2.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025jp-3.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025jp-4.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025jp-5.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025jp-6.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025jp-7.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025jp-8.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025jp-9.jpg",
-              "https://pics.dmm.co.jp/digital/video/13dsvr01025/13dsvr01025jp-10.jpg"
-            ]
-          }
-        },
-        "prices": {
-          "price": "300~",
-          "list_price": "300~",
-          "deliveries": {
-            "delivery": [
-              {
-                "type": "hd",
-                "price": "980",
-                "list_price": "980"
-              },
-              {
-                "type": "download",
-                "price": "780",
-                "list_price": "780"
-              },
-              {
-                "type": "rp",
-                "price": "300",
-                "list_price": "300"
-              }
-            ]
-          }
-        },
-        "date": "2022-11-24 10:11:00",
-        "iteminfo": {
-          "genre": [
-            {
-              "id": 6925,
-              "name": "ハイクオリティVR"
-            },
-            {
-              "id": 6793,
-              "name": "VR専用"
-            },
-            {
-              "id": 5022,
-              "name": "3P・4P"
-            },
-            {
-              "id": 1031,
-              "name": "痴女"
-            },
-            {
-              "id": 1034,
-              "name": "ギャル"
-            },
-            {
-              "id": 5002,
-              "name": "フェラ"
-            },
-            {
-              "id": 4106,
-              "name": "騎乗位"
-            }
-          ],
-          "series": [
-            {
-              "id": 4248208,
-              "name": "領域展開サンドイッチVR"
-            }
-          ],
-          "maker": [
-            {
-              "id": 45276,
-              "name": "SODクリエイト"
-            }
-          ],
-          "actress": [
-            {
-              "id": 1049908,
-              "name": "渚みつき",
-              "ruby": "なぎさみつき"
-            },
-            {
-              "id": 1070448,
-              "name": "百永さりな",
-              "ruby": "ももながさりな"
-            }
-          ],
-          "director": [
-            {
-              "id": 115182,
-              "name": "矢澤レシーブ",
-              "ruby": "やざわれしーぶ"
-            }
-          ],
-          "label": [
-            {
-              "id": 25739,
-              "name": "SODVR"
-            }
-          ]
-        }
-      },
-      {
-        "service_code": "digital",
-        "service_name": "動画",
-        "floor_code": "videoa",
-        "floor_name": "ビデオ",
-        "category_name": "ビデオ (動画)",
         "content_id": "125umd00850",
         "product_id": "125umd00850",
         "title": "【悲報】このあとこの巨乳ちゃんたちがマッサージ師のおじさん達に美味しくいただかれるっ！！3",
@@ -139272,38 +139146,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "4k",
-                "price": "1770",
+                "price": "1239",
                 "list_price": "1770"
               },
               {
                 "type": "hd",
-                "price": "1270",
+                "price": "890",
                 "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               }
             ]
@@ -139370,7 +139244,14 @@
               "name": "----"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -139452,38 +139333,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1480",
+                "price": "1036",
                 "list_price": "1480"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -139550,7 +139431,14 @@
               "name": "セレブの友"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -141124,23 +141012,23 @@
           }
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "780",
+                "price": "546",
                 "list_price": "780"
               },
               {
                 "type": "rp",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               }
             ]
@@ -141287,7 +141175,14 @@
               "name": "TMAVR"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "ブランドストア30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -144995,38 +144890,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "4k",
-                "price": "1770",
+                "price": "1239",
                 "list_price": "1770"
               },
               {
                 "type": "hd",
-                "price": "1270",
+                "price": "890",
                 "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               }
             ]
@@ -145087,7 +144982,14 @@
               "name": "----"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -145169,38 +145071,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1480",
+                "price": "1036",
                 "list_price": "1480"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -145281,7 +145183,14 @@
               "name": "セレブの友"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -146006,33 +145915,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -146089,7 +145998,14 @@
               "name": "h.m.p"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "h.m.p他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -148906,38 +148822,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1480",
+                "price": "1036",
                 "list_price": "1480"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -149090,7 +149006,14 @@
               "name": "セレブの友"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -150357,8 +150280,8 @@
         "title": "【VR】水泳部の夏合宿で生徒・さりなに誘惑されるアナタ…！Hカップ巨乳とデカ尻のパンチラ地獄で理性崩壊！ 他生徒には絶対言えない禁断セックス！汗だく水着美少女と朝まで中出し射精ヤリまくり…！ 百永さりな",
         "volume": "77",
         "review": {
-          "count": 20,
-          "average": "3.80"
+          "count": 21,
+          "average": "3.86"
         },
         "URL": "https://video.dmm.co.jp/av/content/?id=prvr00062",
         "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dprvr00062&af_id=saaaaaaya-990&ch=api",
@@ -150398,23 +150321,23 @@
           }
         },
         "prices": {
-          "price": "150~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "490",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "340",
+                "price": "680",
                 "list_price": "680"
               },
               {
                 "type": "rp",
-                "price": "150",
+                "price": "300",
                 "list_price": "300"
               }
             ]
@@ -150492,14 +150415,7 @@
               "name": "PREMIUM VR"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-30 10:00:00",
-            "date_end": "2026-12-02 09:59:59",
-            "title": "中出し50％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -150768,38 +150684,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1480",
+                "price": "1036",
                 "list_price": "1480"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -150866,7 +150782,14 @@
               "name": "セレブの友"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -151140,38 +151063,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "4k",
-                "price": "1770",
+                "price": "1239",
                 "list_price": "1770"
               },
               {
                 "type": "hd",
-                "price": "1270",
+                "price": "890",
                 "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               }
             ]
@@ -151238,7 +151161,14 @@
               "name": "----"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -151478,33 +151408,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -151587,14 +151517,7 @@
               "name": "ボニータ/妄想族"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -152028,33 +151951,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -152164,14 +152087,7 @@
               "name": "FOCUS"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -152572,33 +152488,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "150~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "680",
+                "price": "340",
                 "list_price": "680"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "150",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "490",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "680",
+                "price": "340",
                 "list_price": "680"
               },
               {
                 "type": "androiddl",
-                "price": "680",
+                "price": "340",
                 "list_price": "680"
               }
             ]
@@ -153050,7 +152966,14 @@
               "name": "ROOKIE"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 10:00:00",
+            "date_end": "2026-12-04 09:59:59",
+            "title": "中出し50％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -156439,33 +156362,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -156528,14 +156451,7 @@
               "name": "卍GROUP"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "JET映像他30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -157718,38 +157634,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "4k",
-                "price": "1480",
+                "price": "1036",
                 "list_price": "1480"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -157832,7 +157748,14 @@
               "name": "セレブの友"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -157914,38 +157837,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "4k",
-                "price": "1770",
+                "price": "1239",
                 "list_price": "1770"
               },
               {
                 "type": "hd",
-                "price": "1270",
+                "price": "890",
                 "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               }
             ]
@@ -158008,7 +157931,14 @@
               "name": "----"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "セレブの友他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -160482,33 +160412,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -160573,7 +160503,14 @@
               "name": "h.m.p"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "h.m.p他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -162994,33 +162931,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -163122,14 +163059,7 @@
               "name": "FOCUS"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -163871,33 +163801,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "890",
+                "price": "1270",
                 "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               }
             ]
@@ -163965,14 +163895,7 @@
               "name": "山と空"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -165633,33 +165556,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "150~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "490",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "340",
+                "price": "680",
                 "list_price": "680"
               },
               {
                 "type": "stream",
-                "price": "150",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "340",
+                "price": "680",
                 "list_price": "680"
               },
               {
                 "type": "androiddl",
-                "price": "340",
+                "price": "680",
                 "list_price": "680"
               }
             ]
@@ -165734,14 +165657,7 @@
               "name": "kira☆kira BLACK GAL"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-30 10:00:00",
-            "date_end": "2026-12-02 09:59:59",
-            "title": "中出し50％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -166366,33 +166282,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -166453,7 +166369,14 @@
               "name": "h.m.p"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 00:10:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "h.m.p他30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -168342,33 +168265,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "150~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
+                "price": "490",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "680",
+                "price": "340",
                 "list_price": "680"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "150",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "680",
+                "price": "340",
                 "list_price": "680"
               },
               {
                 "type": "androiddl",
-                "price": "680",
+                "price": "340",
                 "list_price": "680"
               }
             ]
@@ -168435,7 +168358,14 @@
               "name": "Fitch"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-02 10:00:00",
+            "date_end": "2026-12-04 09:59:59",
+            "title": "中出し50％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -169312,33 +169242,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               },
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -169399,14 +169329,7 @@
               "name": "FOCUS"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-11-25 00:10:00",
-            "date_end": "2026-12-01 23:59:59",
-            "title": "妄想族30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -169726,7 +169649,7 @@
         }
       }
     ],
-    "total_count": 664,
-    "result_count": 664
+    "total_count": 663,
+    "result_count": 663
   }
 }

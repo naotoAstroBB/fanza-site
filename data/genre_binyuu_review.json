@@ -15090,10 +15090,6 @@
               "name": "VR専用"
             },
             {
-              "id": 6548,
-              "name": "独占配信"
-            },
-            {
               "id": 5001,
               "name": "中出し"
             },
@@ -15384,34 +15380,34 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "990~",
-          "list_price": "990~",
+          "price": "500~",
+          "list_price": "500~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "2450",
-                "list_price": "2450"
+                "price": "1950",
+                "list_price": "1950"
               },
               {
                 "type": "download",
-                "price": "1980",
-                "list_price": "1980"
+                "price": "1480",
+                "list_price": "1480"
               },
               {
                 "type": "stream",
-                "price": "990",
-                "list_price": "990"
+                "price": "500",
+                "list_price": "500"
               },
               {
                 "type": "iosdl",
-                "price": "1980",
-                "list_price": "1980"
+                "price": "1480",
+                "list_price": "1480"
               },
               {
                 "type": "androiddl",
-                "price": "1980",
-                "list_price": "1980"
+                "price": "1480",
+                "list_price": "1480"
               }
             ]
           }
@@ -47123,6 +47119,12 @@
               "name": "VR専用"
             }
           ],
+          "series": [
+            {
+              "id": 4606240,
+              "name": "8K喉凹イラマVR"
+            }
+          ],
           "maker": [
             {
               "id": 40039,
@@ -52856,29 +52858,29 @@
           }
         },
         "prices": {
-          "price": "509~",
-          "list_price": "509~",
+          "price": "305~",
+          "list_price": "305~",
           "deliveries": {
             "delivery": [
               {
                 "type": "8k",
-                "price": "1580",
-                "list_price": "1580"
+                "price": "1180",
+                "list_price": "1180"
               },
               {
                 "type": "hd",
-                "price": "998",
-                "list_price": "998"
+                "price": "693",
+                "list_price": "693"
               },
               {
                 "type": "download",
-                "price": "795",
-                "list_price": "795"
+                "price": "590",
+                "list_price": "590"
               },
               {
                 "type": "rp",
-                "price": "509",
-                "list_price": "509"
+                "price": "305",
+                "list_price": "305"
               }
             ]
           }
@@ -152454,33 +152456,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "download",
-                "price": "680",
+                "price": "476",
                 "list_price": "680"
               },
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "680",
+                "price": "476",
                 "list_price": "680"
               },
               {
                 "type": "androiddl",
-                "price": "680",
+                "price": "476",
                 "list_price": "680"
               }
             ]
@@ -152548,7 +152550,14 @@
               "name": "ティッシュ"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-08 00:00:00",
+            "date_end": "2026-12-08 23:59:59",
+            "title": "日替わりセール☆"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -153501,7 +153510,14 @@
               "name": "S1 NO.1 STYLE"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-07 10:00:00",
+            "date_end": "2026-12-09 09:59:59",
+            "title": "エスワンキャンペーン30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -186238,7 +186254,14 @@
               "name": "S1 NO.1 STYLE"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-07 10:00:00",
+            "date_end": "2026-12-09 09:59:59",
+            "title": "エスワンキャンペーン30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -189110,7 +189133,14 @@
               "name": "S1 NO.1 STYLE"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-07 10:00:00",
+            "date_end": "2026-12-09 09:59:59",
+            "title": "エスワンキャンペーン30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -189795,149 +189825,6 @@
         "floor_code": "videoa",
         "floor_name": "ビデオ",
         "category_name": "ビデオ (動画)",
-        "content_id": "vrkm00439",
-        "product_id": "vrkm00439",
-        "title": "【VR】天井特化アングルVR ～姫川ワールドへようこそ～",
-        "volume": "88",
-        "review": {
-          "count": 28,
-          "average": "4.68"
-        },
-        "URL": "https://video.dmm.co.jp/av/content/?id=vrkm00439",
-        "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dvrkm00439&af_id=saaaaaaya-990&ch=api",
-        "imageURL": {
-          "large": "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439pl.jpg",
-          "small": "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439ps.jpg",
-          "list": "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439pt.jpg"
-        },
-        "sampleImageURL": {
-          "sample_s": {
-            "image": [
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-1.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-2.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-3.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-4.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-5.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-6.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-7.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-8.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-9.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-10.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-11.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-12.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-13.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-14.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439-15.jpg"
-            ]
-          },
-          "sample_l": {
-            "image": [
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-1.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-2.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-3.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-4.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-5.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-6.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-7.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-8.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-9.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-10.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-11.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-12.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-13.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-14.jpg",
-              "https://pics.dmm.co.jp/digital/video/vrkm00439/vrkm00439jp-15.jpg"
-            ]
-          }
-        },
-        "prices": {
-          "price": "305~",
-          "list_price": "305~",
-          "deliveries": {
-            "delivery": [
-              {
-                "type": "hd",
-                "price": "693",
-                "list_price": "693"
-              },
-              {
-                "type": "download",
-                "price": "590",
-                "list_price": "590"
-              },
-              {
-                "type": "rp",
-                "price": "305",
-                "list_price": "305"
-              }
-            ]
-          }
-        },
-        "date": "2021-11-15 10:00:37",
-        "iteminfo": {
-          "genre": [
-            {
-              "id": 4025,
-              "name": "単体作品"
-            },
-            {
-              "id": 6925,
-              "name": "ハイクオリティVR"
-            },
-            {
-              "id": 6793,
-              "name": "VR専用"
-            },
-            {
-              "id": 5001,
-              "name": "中出し"
-            },
-            {
-              "id": 4106,
-              "name": "騎乗位"
-            },
-            {
-              "id": 5063,
-              "name": "主観"
-            },
-            {
-              "id": 102,
-              "name": "美乳"
-            }
-          ],
-          "series": [
-            {
-              "id": 233244,
-              "name": "天井特化アングル"
-            }
-          ],
-          "maker": [
-            {
-              "id": 40071,
-              "name": "ケイ・エム・プロデュース"
-            }
-          ],
-          "director": [
-            {
-              "id": 116932,
-              "name": "宮迫メンバー",
-              "ruby": "みやさこめんばー"
-            }
-          ],
-          "label": [
-            {
-              "id": 25637,
-              "name": "KMPVR"
-            }
-          ]
-        }
-      },
-      {
-        "service_code": "digital",
-        "service_name": "動画",
-        "floor_code": "videoa",
-        "floor_name": "ビデオ",
-        "category_name": "ビデオ (動画)",
         "content_id": "miaa00426",
         "product_id": "miaa00426",
         "title": "「あぁこねくりたい！！」 年下の幼なじみが無警戒ノーブラこんにちは！！ぽろり丸見えプリプリ乳首をイジってヤル！！ 東條なつ",
@@ -190265,7 +190152,14 @@
               "name": "S1 NO.1 STYLE"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-07 10:00:00",
+            "date_end": "2026-12-09 09:59:59",
+            "title": "エスワンキャンペーン30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -201314,6 +201208,169 @@
             {
               "id": 25637,
               "name": "KMPVR"
+            }
+          ]
+        }
+      },
+      {
+        "service_code": "digital",
+        "service_name": "動画",
+        "floor_code": "videoa",
+        "floor_name": "ビデオ",
+        "category_name": "ビデオ (動画)",
+        "content_id": "pxvr00484",
+        "product_id": "pxvr00484",
+        "title": "【VR】爆乳人妻が間違って混浴に！鉢合わせたボクのチンポに釘付け！勃起に責任を感じて何度もヌいてくれた！ 宇佐美すい【8K】",
+        "volume": "85",
+        "review": {
+          "count": 9,
+          "average": "4.67"
+        },
+        "URL": "https://video.dmm.co.jp/av/content/?id=pxvr00484",
+        "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dpxvr00484&af_id=saaaaaaya-990&ch=api",
+        "imageURL": {
+          "large": "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484pl.jpg",
+          "small": "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484ps.jpg",
+          "list": "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484pt.jpg"
+        },
+        "sampleImageURL": {
+          "sample_s": {
+            "image": [
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484-1.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484-2.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484-3.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484-4.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484-5.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484-6.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484-7.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484-8.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484-9.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484-10.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484-11.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484-12.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484-13.jpg"
+            ]
+          },
+          "sample_l": {
+            "image": [
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484jp-1.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484jp-2.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484jp-3.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484jp-4.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484jp-5.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484jp-6.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484jp-7.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484jp-8.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484jp-9.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484jp-10.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484jp-11.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484jp-12.jpg",
+              "https://pics.dmm.co.jp/digital/video/pxvr00484/pxvr00484jp-13.jpg"
+            ]
+          }
+        },
+        "prices": {
+          "price": "509~",
+          "list_price": "509~",
+          "deliveries": {
+            "delivery": [
+              {
+                "type": "8k",
+                "price": "1580",
+                "list_price": "1580"
+              },
+              {
+                "type": "hd",
+                "price": "998",
+                "list_price": "998"
+              },
+              {
+                "type": "download",
+                "price": "795",
+                "list_price": "795"
+              },
+              {
+                "type": "rp",
+                "price": "509",
+                "list_price": "509"
+              }
+            ]
+          }
+        },
+        "date": "2026-08-12 00:10:00",
+        "iteminfo": {
+          "genre": [
+            {
+              "id": 6925,
+              "name": "ハイクオリティVR"
+            },
+            {
+              "id": 307935,
+              "name": "8KVR"
+            },
+            {
+              "id": 4025,
+              "name": "単体作品"
+            },
+            {
+              "id": 6793,
+              "name": "VR専用"
+            },
+            {
+              "id": 6548,
+              "name": "独占配信"
+            },
+            {
+              "id": 4140,
+              "name": "温泉"
+            },
+            {
+              "id": 5001,
+              "name": "中出し"
+            },
+            {
+              "id": 4106,
+              "name": "騎乗位"
+            },
+            {
+              "id": 102,
+              "name": "美乳"
+            },
+            {
+              "id": 2001,
+              "name": "巨乳"
+            }
+          ],
+          "series": [
+            {
+              "id": 4587993,
+              "name": "催淫の湯"
+            }
+          ],
+          "maker": [
+            {
+              "id": 40534,
+              "name": "P-BOX VR"
+            }
+          ],
+          "actress": [
+            {
+              "id": 1091797,
+              "name": "宇佐美すい",
+              "ruby": "うさみすい"
+            }
+          ],
+          "director": [
+            {
+              "id": 117948,
+              "name": "白鳥ニドミ",
+              "ruby": "しらとりにどみ"
+            }
+          ],
+          "label": [
+            {
+              "id": 46146,
+              "name": "P-BOX VR"
             }
           ]
         }

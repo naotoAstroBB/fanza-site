@@ -339,6 +339,11 @@
                 "list_price": "2180"
               },
               {
+                "type": "hd",
+                "price": "2700",
+                "list_price": "2700"
+              },
+              {
                 "type": "iosdl",
                 "price": "2180",
                 "list_price": "2180"
@@ -3241,10 +3246,6 @@
             {
               "id": 6793,
               "name": "VR専用"
-            },
-            {
-              "id": 6548,
-              "name": "独占配信"
             },
             {
               "id": 6003,
@@ -9556,8 +9557,8 @@
             },
             {
               "id": 1099623,
-              "name": "真白ふわり",
-              "ruby": "ましろふわり"
+              "name": "五色ふわり（真白ふわり）",
+              "ruby": "ごしきふわり（ましろふわり）"
             },
             {
               "id": 1091230,
@@ -25944,7 +25945,14 @@
               "name": "S1 NO.1 STYLE"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-07 10:00:00",
+            "date_end": "2026-12-09 09:59:59",
+            "title": "エスワンキャンペーン30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -26622,33 +26630,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "826",
+                "price": "1180",
                 "list_price": "1180"
               },
               {
                 "type": "download",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               },
               {
                 "type": "androiddl",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               }
             ]
@@ -27035,14 +27043,7 @@
               "name": "S1 NO.1 STYLE"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-12-04 10:00:00",
-            "date_end": "2026-12-07 09:59:59",
-            "title": "エスワンキャンペーン30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -44546,7 +44547,14 @@
               "name": "S1 NO.1 STYLE"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-07 10:00:00",
+            "date_end": "2026-12-09 09:59:59",
+            "title": "エスワンキャンペーン30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -45995,7 +46003,14 @@
               "name": "S1 NO.1 STYLE"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-07 10:00:00",
+            "date_end": "2026-12-09 09:59:59",
+            "title": "エスワンキャンペーン30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -47195,7 +47210,14 @@
               "name": "S1 NO.1 STYLE"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-07 10:00:00",
+            "date_end": "2026-12-09 09:59:59",
+            "title": "エスワンキャンペーン30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -47894,38 +47916,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "4k",
-                "price": "1316",
+                "price": "1880",
                 "list_price": "1880"
               },
               {
                 "type": "hd",
-                "price": "826",
+                "price": "1180",
                 "list_price": "1180"
               },
               {
                 "type": "download",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               },
               {
                 "type": "androiddl",
-                "price": "546",
+                "price": "780",
                 "list_price": "780"
               }
             ]
@@ -48007,14 +48029,7 @@
               "name": "S1 NO.1 STYLE"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-12-04 10:00:00",
-            "date_end": "2026-12-07 09:59:59",
-            "title": "エスワンキャンペーン30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",

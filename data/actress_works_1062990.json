@@ -5005,19 +5005,24 @@
           }
         },
         "prices": {
-          "price": "998~",
-          "list_price": "998~",
+          "price": "509~",
+          "list_price": "509~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "1304",
-                "list_price": "1304"
+                "price": "998",
+                "list_price": "998"
               },
               {
                 "type": "download",
-                "price": "998",
-                "list_price": "998"
+                "price": "795",
+                "list_price": "795"
+              },
+              {
+                "type": "rp",
+                "price": "509",
+                "list_price": "509"
               }
             ]
           }
@@ -5444,8 +5449,8 @@
         },
         "campaign": [
           {
-            "date_begin": "2026-12-02 00:10:00",
-            "date_end": "2026-12-08 23:59:59",
+            "date_begin": "2026-12-09 00:10:00",
+            "date_end": "2026-12-15 23:59:59",
             "title": "ブランドストア30％OFF"
           }
         ]
@@ -10677,33 +10682,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "350~",
+          "price": "500~",
           "list_price": "500~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "350",
+                "price": "500",
                 "list_price": "500"
               },
               {
                 "type": "hd",
-                "price": "1036",
+                "price": "1480",
                 "list_price": "1480"
               },
               {
                 "type": "iosdl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               }
             ]
@@ -10818,14 +10823,7 @@
               "name": "桃太郎プレミアムベスト"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-12-02 00:10:00",
-            "date_end": "2026-12-08 23:59:59",
-            "title": "桃太郎映像出版30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -14589,94 +14587,9 @@
               "ruby": "くどうゆり"
             },
             {
-              "id": 1075460,
-              "name": "玉城夏帆",
-              "ruby": "たましろかほ"
-            },
-            {
-              "id": 1084796,
-              "name": "五日市芽依",
-              "ruby": "いつかいちめい"
-            },
-            {
-              "id": 1087778,
-              "name": "月野江すい",
-              "ruby": "つきのえすい"
-            },
-            {
-              "id": 1076340,
-              "name": "浜辺栞帆",
-              "ruby": "はまべかほ"
-            },
-            {
-              "id": 1097608,
-              "name": "三池小春",
-              "ruby": "みいけこはる"
-            },
-            {
-              "id": 1053420,
-              "name": "竹内有紀",
-              "ruby": "たけうちゆき"
-            },
-            {
-              "id": 1020973,
-              "name": "推川ゆうり",
-              "ruby": "おしかわゆうり"
-            },
-            {
-              "id": 1024513,
-              "name": "橘メアリー",
-              "ruby": "たちばなめありー"
-            },
-            {
-              "id": 1051794,
-              "name": "根尾あかり",
-              "ruby": "ねおあかり"
-            },
-            {
-              "id": 1094990,
-              "name": "安斉愛結",
-              "ruby": "あんざいあゆ"
-            },
-            {
-              "id": 1020685,
-              "name": "森沢かな（飯岡かなこ）",
-              "ruby": "もりさわかな（いいおかかなこ）"
-            },
-            {
-              "id": 1076762,
-              "name": "和久井美兎",
-              "ruby": "わくいみと"
-            },
-            {
-              "id": 1047612,
-              "name": "羽田つばさ",
-              "ruby": "はねだつばさ"
-            },
-            {
-              "id": 1065327,
-              "name": "有岡みう",
-              "ruby": "ありおかみう"
-            },
-            {
-              "id": 1032266,
-              "name": "向井藍",
-              "ruby": "むかいあい"
-            },
-            {
-              "id": 1032774,
-              "name": "あおいれな",
-              "ruby": "あおいれな"
-            },
-            {
-              "id": 1051967,
-              "name": "桜樹玲奈",
-              "ruby": "さくらぎれいな"
-            },
-            {
-              "id": 1059338,
-              "name": "叶ユリア",
-              "ruby": "かなえゆりあ"
+              "id": 1052930,
+              "name": "吉根ゆりあ",
+              "ruby": "よしねゆりあ"
             },
             {
               "id": 1043832,
@@ -14684,9 +14597,34 @@
               "ruby": "たからだもなみ"
             },
             {
-              "id": 1052930,
-              "name": "吉根ゆりあ",
-              "ruby": "よしねゆりあ"
+              "id": 1059338,
+              "name": "叶ユリア",
+              "ruby": "かなえゆりあ"
+            },
+            {
+              "id": 1051967,
+              "name": "桜樹玲奈",
+              "ruby": "さくらぎれいな"
+            },
+            {
+              "id": 1032774,
+              "name": "あおいれな",
+              "ruby": "あおいれな"
+            },
+            {
+              "id": 1032266,
+              "name": "向井藍",
+              "ruby": "むかいあい"
+            },
+            {
+              "id": 1065327,
+              "name": "有岡みう",
+              "ruby": "ありおかみう"
+            },
+            {
+              "id": 1047612,
+              "name": "羽田つばさ",
+              "ruby": "はねだつばさ"
             },
             {
               "id": 1062990,
@@ -14697,6 +14635,66 @@
               "id": 1061586,
               "name": "森日向子",
               "ruby": "もりひなこ"
+            },
+            {
+              "id": 1076762,
+              "name": "和久井美兎",
+              "ruby": "わくいみと"
+            },
+            {
+              "id": 1094990,
+              "name": "安斉愛結",
+              "ruby": "あんざいあゆ"
+            },
+            {
+              "id": 1051794,
+              "name": "根尾あかり",
+              "ruby": "ねおあかり"
+            },
+            {
+              "id": 1024513,
+              "name": "橘メアリー",
+              "ruby": "たちばなめありー"
+            },
+            {
+              "id": 1020973,
+              "name": "推川ゆうり",
+              "ruby": "おしかわゆうり"
+            },
+            {
+              "id": 1053420,
+              "name": "竹内有紀",
+              "ruby": "たけうちゆき"
+            },
+            {
+              "id": 1097608,
+              "name": "三池小春",
+              "ruby": "みいけこはる"
+            },
+            {
+              "id": 1076340,
+              "name": "浜辺栞帆",
+              "ruby": "はまべかほ"
+            },
+            {
+              "id": 1087778,
+              "name": "月野江すい",
+              "ruby": "つきのえすい"
+            },
+            {
+              "id": 1084796,
+              "name": "五日市芽依",
+              "ruby": "いつかいちめい"
+            },
+            {
+              "id": 1075460,
+              "name": "玉城夏帆",
+              "ruby": "たましろかほ"
+            },
+            {
+              "id": 1020685,
+              "name": "森沢かな（飯岡かなこ）",
+              "ruby": "もりさわかな（いいおかかなこ）"
             },
             {
               "id": 1085389,
@@ -26236,33 +26234,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -26407,14 +26405,7 @@
               "name": "桃太郎プレミアムベスト"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-12-02 00:10:00",
-            "date_end": "2026-12-08 23:59:59",
-            "title": "桃太郎映像出版30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -26980,23 +26971,23 @@
           }
         },
         "prices": {
-          "price": "305~",
+          "price": "213~",
           "list_price": "305~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "693",
+                "price": "485",
                 "list_price": "693"
               },
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "rp",
-                "price": "305",
+                "price": "213",
                 "list_price": "305"
               }
             ]
@@ -27161,7 +27152,14 @@
               "name": "KMPVR"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-09 00:10:00",
+            "date_end": "2026-12-15 23:59:59",
+            "title": "ブランドストア30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -44452,33 +44450,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -44583,14 +44581,7 @@
               "name": "桃太郎プレミアムベスト"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-12-02 00:10:00",
-            "date_end": "2026-12-08 23:59:59",
-            "title": "桃太郎映像出版30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -51149,33 +51140,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -51270,14 +51261,7 @@
               "name": "桃太郎プレミアムベスト"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-12-02 00:10:00",
-            "date_end": "2026-12-08 23:59:59",
-            "title": "桃太郎映像出版30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -58024,8 +58008,8 @@
         "title": "身動き出来ずに痴女られる逆3P挟み撃ち痴女ハーレムBEST52本番",
         "volume": "476",
         "review": {
-          "count": 35,
-          "average": "4.23"
+          "count": 36,
+          "average": "4.25"
         },
         "URL": "https://video.dmm.co.jp/av/content/?id=cjob00147",
         "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dcjob00147&af_id=saaaaaaya-990&ch=api",
@@ -67905,33 +67889,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "hd",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "413",
+                "price": "590",
                 "list_price": "590"
               }
             ]
@@ -68002,14 +67986,7 @@
               "name": "若桃"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-12-02 00:10:00",
-            "date_end": "2026-12-08 23:59:59",
-            "title": "桃太郎映像出版30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -118848,33 +118825,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "210~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
+                "price": "686",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "210",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "413",
                 "list_price": "590"
               }
             ]
@@ -118940,7 +118917,14 @@
               "name": "DEEP’S"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-09 00:10:00",
+            "date_end": "2026-12-10 23:59:59",
+            "title": "みんなのお気に入り30％OFF"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -127818,33 +127802,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "350~",
+          "price": "500~",
           "list_price": "500~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "1386",
+                "price": "1980",
                 "list_price": "1980"
               },
               {
                 "type": "download",
-                "price": "1036",
+                "price": "1480",
                 "list_price": "1480"
               },
               {
                 "type": "stream",
-                "price": "350",
+                "price": "500",
                 "list_price": "500"
               },
               {
                 "type": "iosdl",
-                "price": "1036",
+                "price": "1480",
                 "list_price": "1480"
               },
               {
                 "type": "androiddl",
-                "price": "1036",
+                "price": "1480",
                 "list_price": "1480"
               }
             ]
@@ -127914,14 +127898,7 @@
               "name": "COBRA（ワープ）"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-12-07 00:10:00",
-            "date_end": "2026-12-08 23:59:59",
-            "title": "みんなのお気に入り30％OFF"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",

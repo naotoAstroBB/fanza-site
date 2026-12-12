@@ -509,10 +509,6 @@
         "iteminfo": {
           "genre": [
             {
-              "id": 6012,
-              "name": "4時間以上作品"
-            },
-            {
               "id": 6533,
               "name": "ハイビジョン"
             },
@@ -535,6 +531,10 @@
             {
               "id": 4015,
               "name": "ニューハーフ"
+            },
+            {
+              "id": 6012,
+              "name": "4時間以上作品"
             }
           ],
           "maker": [
@@ -3254,33 +3254,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "150~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "1180",
+                "price": "590",
                 "list_price": "1180"
               },
               {
                 "type": "download",
-                "price": "780",
+                "price": "390",
                 "list_price": "780"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "150",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "780",
+                "price": "390",
                 "list_price": "780"
               },
               {
                 "type": "androiddl",
-                "price": "780",
+                "price": "390",
                 "list_price": "780"
               }
             ]
@@ -3508,7 +3508,14 @@
               "name": "ダスッ！"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-11 10:00:00",
+            "date_end": "2026-12-14 09:59:59",
+            "title": "50％OFFキャンペーン"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -8362,7 +8369,7 @@
         "title": "男友達で親友だった幼馴染はニューハーフになっていた。 愛沢さら",
         "volume": "120",
         "review": {
-          "count": 3,
+          "count": 4,
           "average": "5.00"
         },
         "URL": "https://video.dmm.co.jp/av/content/?id=dass00057",
@@ -8411,33 +8418,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "210~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "896",
+                "price": "1280",
                 "list_price": "1280"
               },
               {
                 "type": "download",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "stream",
-                "price": "210",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "686",
+                "price": "980",
                 "list_price": "980"
               }
             ]
@@ -8501,14 +8508,7 @@
               "name": "ダスッ！"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-12-10 00:00:00",
-            "date_end": "2026-12-10 23:59:59",
-            "title": "日替わりセール◆"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",

@@ -1046,38 +1046,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "580~",
+          "price": "290~",
           "list_price": "580~",
           "deliveries": {
             "delivery": [
               {
                 "type": "download",
-                "price": "1680",
+                "price": "840",
                 "list_price": "1680"
               },
               {
                 "type": "stream",
-                "price": "580",
+                "price": "290",
                 "list_price": "580"
               },
               {
                 "type": "4k",
-                "price": "1880",
+                "price": "940",
                 "list_price": "1880"
               },
               {
                 "type": "hd",
-                "price": "1780",
+                "price": "890",
                 "list_price": "1780"
               },
               {
                 "type": "iosdl",
-                "price": "1680",
+                "price": "840",
                 "list_price": "1680"
               },
               {
                 "type": "androiddl",
-                "price": "1680",
+                "price": "840",
                 "list_price": "1680"
               }
             ]
@@ -1144,7 +1144,14 @@
               "name": "S-Cute"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-18 10:10:00",
+            "date_end": "2026-12-21 09:59:59",
+            "title": "50％OFFキャンペーン"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -5939,33 +5946,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "250~",
+          "price": "500~",
           "list_price": "500~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "840",
+                "price": "1680",
                 "list_price": "1680"
               },
               {
                 "type": "download",
-                "price": "590",
+                "price": "1180",
                 "list_price": "1180"
               },
               {
                 "type": "stream",
-                "price": "250",
+                "price": "500",
                 "list_price": "500"
               },
               {
                 "type": "iosdl",
-                "price": "590",
+                "price": "1180",
                 "list_price": "1180"
               },
               {
                 "type": "androiddl",
-                "price": "590",
+                "price": "1180",
                 "list_price": "1180"
               }
             ]
@@ -6021,14 +6028,7 @@
               "name": "はじめ企画"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-12-16 10:10:00",
-            "date_end": "2026-12-18 09:59:59",
-            "title": "50％OFFキャンペーン"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -18824,13 +18824,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -18839,13 +18839,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -36951,33 +36951,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "300~",
+          "price": "150~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "1180",
+                "price": "590",
                 "list_price": "1180"
               },
               {
                 "type": "download",
-                "price": "780",
+                "price": "390",
                 "list_price": "780"
               },
               {
                 "type": "stream",
-                "price": "300",
+                "price": "150",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "780",
+                "price": "390",
                 "list_price": "780"
               },
               {
                 "type": "androiddl",
-                "price": "780",
+                "price": "390",
                 "list_price": "780"
               }
             ]
@@ -37033,7 +37033,14 @@
               "name": "はじめ企画"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-18 10:10:00",
+            "date_end": "2026-12-21 09:59:59",
+            "title": "50％OFFキャンペーン"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -37658,13 +37665,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -37673,13 +37680,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -54204,6 +54211,184 @@
         "floor_code": "videoa",
         "floor_name": "ビデオ",
         "category_name": "ビデオ (動画)",
+        "content_id": "1nhdtb00429",
+        "product_id": "1nhdtb00429",
+        "title": "上川星空 さよならアナル処女",
+        "volume": "198",
+        "review": {
+          "count": 21,
+          "average": "4.76"
+        },
+        "URL": "https://video.dmm.co.jp/av/content/?id=1nhdtb00429",
+        "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1nhdtb00429&af_id=saaaaaaya-990&ch=api",
+        "imageURL": {
+          "large": "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429pl.jpg",
+          "small": "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429ps.jpg",
+          "list": "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429pt.jpg"
+        },
+        "sampleImageURL": {
+          "sample_s": {
+            "image": [
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-1.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-2.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-3.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-4.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-5.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-6.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-7.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-8.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-9.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-10.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-11.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-12.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-13.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-14.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-15.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-16.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-17.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-18.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-19.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-20.jpg"
+            ]
+          },
+          "sample_l": {
+            "image": [
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-1.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-2.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-3.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-4.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-5.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-6.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-7.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-8.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-9.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-10.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-11.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-12.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-13.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-14.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-15.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-16.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-17.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-18.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-19.jpg",
+              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-20.jpg"
+            ]
+          }
+        },
+        "sampleMovieURL": {
+          "size_476_306": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1nhdtb429/size=476_306/affi_id=saaaaaaya-990/",
+          "size_560_360": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1nhdtb429/size=560_360/affi_id=saaaaaaya-990/",
+          "size_644_414": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1nhdtb429/size=644_414/affi_id=saaaaaaya-990/",
+          "size_720_480": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1nhdtb429/size=720_480/affi_id=saaaaaaya-990/",
+          "pc_flag": 1,
+          "sp_flag": 1
+        },
+        "prices": {
+          "price": "300~",
+          "list_price": "300~",
+          "deliveries": {
+            "delivery": [
+              {
+                "type": "hd",
+                "price": "1270",
+                "list_price": "1270"
+              },
+              {
+                "type": "download",
+                "price": "980",
+                "list_price": "980"
+              },
+              {
+                "type": "stream",
+                "price": "300",
+                "list_price": "300"
+              },
+              {
+                "type": "iosdl",
+                "price": "980",
+                "list_price": "980"
+              },
+              {
+                "type": "androiddl",
+                "price": "980",
+                "list_price": "980"
+              }
+            ]
+          }
+        },
+        "date": "2020-08-27 10:00:54",
+        "iteminfo": {
+          "genre": [
+            {
+              "id": 6533,
+              "name": "ハイビジョン"
+            },
+            {
+              "id": 4025,
+              "name": "単体作品"
+            },
+            {
+              "id": 5022,
+              "name": "3P・4P"
+            },
+            {
+              "id": 28,
+              "name": "羞恥"
+            },
+            {
+              "id": 5076,
+              "name": "アナルセックス"
+            },
+            {
+              "id": 1027,
+              "name": "美少女"
+            },
+            {
+              "id": 2006,
+              "name": "スレンダー"
+            }
+          ],
+          "series": [
+            {
+              "id": 4375054,
+              "name": "アナル解禁"
+            }
+          ],
+          "maker": [
+            {
+              "id": 40001,
+              "name": "ナチュラルハイ"
+            }
+          ],
+          "actress": [
+            {
+              "id": 1044811,
+              "name": "上川星空",
+              "ruby": "かみかわそら"
+            }
+          ],
+          "director": [
+            {
+              "id": 102353,
+              "name": "レモンハート中島",
+              "ruby": "れもんはーとなかじま"
+            }
+          ],
+          "label": [
+            {
+              "id": 99999,
+              "name": "----"
+            }
+          ]
+        }
+      },
+      {
+        "service_code": "digital",
+        "service_name": "動画",
+        "floor_code": "videoa",
+        "floor_name": "ビデオ",
+        "category_name": "ビデオ (動画)",
         "content_id": "hjmo00609",
         "product_id": "hjmo00609",
         "title": "外回りで湿った黒パンストOL専門 固定ディルド腰ふり羞恥ゲーム ジワジワとサイズが大きくなっていく障害物レース悶絶アクメ！制限時間内にゴールできなかったら即ハメ中出し罰ゲーム！",
@@ -54467,184 +54652,6 @@
             {
               "id": 25739,
               "name": "SODVR"
-            }
-          ]
-        }
-      },
-      {
-        "service_code": "digital",
-        "service_name": "動画",
-        "floor_code": "videoa",
-        "floor_name": "ビデオ",
-        "category_name": "ビデオ (動画)",
-        "content_id": "1nhdtb00429",
-        "product_id": "1nhdtb00429",
-        "title": "上川星空 さよならアナル処女",
-        "volume": "198",
-        "review": {
-          "count": 20,
-          "average": "4.75"
-        },
-        "URL": "https://video.dmm.co.jp/av/content/?id=1nhdtb00429",
-        "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1nhdtb00429&af_id=saaaaaaya-990&ch=api",
-        "imageURL": {
-          "large": "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429pl.jpg",
-          "small": "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429ps.jpg",
-          "list": "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429pt.jpg"
-        },
-        "sampleImageURL": {
-          "sample_s": {
-            "image": [
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-1.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-2.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-3.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-4.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-5.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-6.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-7.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-8.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-9.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-10.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-11.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-12.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-13.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-14.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-15.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-16.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-17.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-18.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-19.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429-20.jpg"
-            ]
-          },
-          "sample_l": {
-            "image": [
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-1.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-2.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-3.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-4.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-5.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-6.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-7.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-8.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-9.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-10.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-11.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-12.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-13.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-14.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-15.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-16.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-17.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-18.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-19.jpg",
-              "https://pics.dmm.co.jp/digital/video/1nhdtb00429/1nhdtb00429jp-20.jpg"
-            ]
-          }
-        },
-        "sampleMovieURL": {
-          "size_476_306": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1nhdtb429/size=476_306/affi_id=saaaaaaya-990/",
-          "size_560_360": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1nhdtb429/size=560_360/affi_id=saaaaaaya-990/",
-          "size_644_414": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1nhdtb429/size=644_414/affi_id=saaaaaaya-990/",
-          "size_720_480": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1nhdtb429/size=720_480/affi_id=saaaaaaya-990/",
-          "pc_flag": 1,
-          "sp_flag": 1
-        },
-        "prices": {
-          "price": "300~",
-          "list_price": "300~",
-          "deliveries": {
-            "delivery": [
-              {
-                "type": "hd",
-                "price": "980",
-                "list_price": "980"
-              },
-              {
-                "type": "download",
-                "price": "590",
-                "list_price": "590"
-              },
-              {
-                "type": "stream",
-                "price": "300",
-                "list_price": "300"
-              },
-              {
-                "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
-              },
-              {
-                "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
-              }
-            ]
-          }
-        },
-        "date": "2020-08-27 10:00:54",
-        "iteminfo": {
-          "genre": [
-            {
-              "id": 6533,
-              "name": "ハイビジョン"
-            },
-            {
-              "id": 4025,
-              "name": "単体作品"
-            },
-            {
-              "id": 5022,
-              "name": "3P・4P"
-            },
-            {
-              "id": 28,
-              "name": "羞恥"
-            },
-            {
-              "id": 5076,
-              "name": "アナルセックス"
-            },
-            {
-              "id": 1027,
-              "name": "美少女"
-            },
-            {
-              "id": 2006,
-              "name": "スレンダー"
-            }
-          ],
-          "series": [
-            {
-              "id": 4375054,
-              "name": "アナル解禁"
-            }
-          ],
-          "maker": [
-            {
-              "id": 40001,
-              "name": "ナチュラルハイ"
-            }
-          ],
-          "actress": [
-            {
-              "id": 1044811,
-              "name": "上川星空",
-              "ruby": "かみかわそら"
-            }
-          ],
-          "director": [
-            {
-              "id": 102353,
-              "name": "レモンハート中島",
-              "ruby": "れもんはーとなかじま"
-            }
-          ],
-          "label": [
-            {
-              "id": 99999,
-              "name": "----"
             }
           ]
         }
@@ -59668,13 +59675,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -59683,13 +59690,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -85411,13 +85418,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -85426,13 +85433,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -90043,33 +90050,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "500~",
+          "price": "250~",
           "list_price": "500~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "1680",
+                "price": "840",
                 "list_price": "1680"
               },
               {
                 "type": "download",
-                "price": "1180",
+                "price": "590",
                 "list_price": "1180"
               },
               {
                 "type": "stream",
-                "price": "500",
+                "price": "250",
                 "list_price": "500"
               },
               {
                 "type": "iosdl",
-                "price": "1180",
+                "price": "590",
                 "list_price": "1180"
               },
               {
                 "type": "androiddl",
-                "price": "1180",
+                "price": "590",
                 "list_price": "1180"
               }
             ]
@@ -90137,7 +90144,14 @@
               "name": "MOODYZ DIVA"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-18 10:10:00",
+            "date_end": "2026-12-21 09:59:59",
+            "title": "50％OFFキャンペーン"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -92904,13 +92918,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -92919,13 +92933,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -93243,13 +93257,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -93258,13 +93272,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -97364,13 +97378,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -97379,13 +97393,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -99721,13 +99735,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -99736,13 +99750,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -99882,13 +99896,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -99897,13 +99911,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -100693,38 +100707,38 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "500~",
+          "price": "250~",
           "list_price": "500~",
           "deliveries": {
             "delivery": [
               {
                 "type": "4k",
-                "price": "2680",
+                "price": "1340",
                 "list_price": "2680"
               },
               {
                 "type": "hd",
-                "price": "1980",
+                "price": "990",
                 "list_price": "1980"
               },
               {
                 "type": "download",
-                "price": "1480",
+                "price": "740",
                 "list_price": "1480"
               },
               {
                 "type": "stream",
-                "price": "500",
+                "price": "250",
                 "list_price": "500"
               },
               {
                 "type": "iosdl",
-                "price": "1480",
+                "price": "740",
                 "list_price": "1480"
               },
               {
                 "type": "androiddl",
-                "price": "1480",
+                "price": "740",
                 "list_price": "1480"
               }
             ]
@@ -100796,7 +100810,14 @@
               "name": "熟れコミ"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-18 10:10:00",
+            "date_end": "2026-12-21 09:59:59",
+            "title": "50％OFFキャンペーン"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -103846,13 +103867,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -103861,13 +103882,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -112310,13 +112331,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -112325,13 +112346,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -119424,13 +119445,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -119439,13 +119460,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -131086,13 +131107,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -131101,13 +131122,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -131572,33 +131593,33 @@
           "sp_flag": 1
         },
         "prices": {
-          "price": "150~",
+          "price": "300~",
           "list_price": "300~",
           "deliveries": {
             "delivery": [
               {
                 "type": "hd",
-                "price": "490",
+                "price": "980",
                 "list_price": "980"
               },
               {
                 "type": "download",
-                "price": "340",
+                "price": "680",
                 "list_price": "680"
               },
               {
                 "type": "stream",
-                "price": "150",
+                "price": "300",
                 "list_price": "300"
               },
               {
                 "type": "iosdl",
-                "price": "340",
+                "price": "680",
                 "list_price": "680"
               },
               {
                 "type": "androiddl",
-                "price": "340",
+                "price": "680",
                 "list_price": "680"
               }
             ]
@@ -131661,14 +131682,7 @@
               "name": "はじめ企画"
             }
           ]
-        },
-        "campaign": [
-          {
-            "date_begin": "2026-12-16 10:10:00",
-            "date_end": "2026-12-18 09:59:59",
-            "title": "50％OFFキャンペーン"
-          }
-        ]
+        }
       },
       {
         "service_code": "digital",
@@ -131932,13 +131946,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -131947,13 +131961,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -132099,13 +132113,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -132114,13 +132128,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -134798,168 +134812,6 @@
             {
               "id": 5182,
               "name": "実録出版 小次郎"
-            }
-          ]
-        }
-      },
-      {
-        "service_code": "digital",
-        "service_name": "動画",
-        "floor_code": "videoa",
-        "floor_name": "ビデオ",
-        "category_name": "ビデオ (動画)",
-        "content_id": "jur00081",
-        "product_id": "jur00081",
-        "title": "ヌードモデルNTR 上司と羞恥に溺れた妻の衝撃的浮気映像 いち花",
-        "volume": "131",
-        "review": {
-          "count": 9,
-          "average": "4.56"
-        },
-        "URL": "https://video.dmm.co.jp/av/content/?id=jur00081",
-        "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Djur00081&af_id=saaaaaaya-990&ch=api",
-        "imageURL": {
-          "large": "https://pics.dmm.co.jp/digital/video/jur00081/jur00081pl.jpg",
-          "small": "https://pics.dmm.co.jp/digital/video/jur00081/jur00081ps.jpg",
-          "list": "https://pics.dmm.co.jp/digital/video/jur00081/jur00081pt.jpg"
-        },
-        "sampleImageURL": {
-          "sample_s": {
-            "image": [
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-1.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-2.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-3.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-4.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-5.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-6.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-7.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-8.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-9.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-10.jpg"
-            ]
-          },
-          "sample_l": {
-            "image": [
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-1.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-2.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-3.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-4.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-5.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-6.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-7.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-8.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-9.jpg",
-              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-10.jpg"
-            ]
-          }
-        },
-        "sampleMovieURL": {
-          "size_476_306": "https://www.dmm.co.jp/litevideo/-/part/=/cid=jur00081/size=476_306/affi_id=saaaaaaya-990/",
-          "size_560_360": "https://www.dmm.co.jp/litevideo/-/part/=/cid=jur00081/size=560_360/affi_id=saaaaaaya-990/",
-          "size_644_414": "https://www.dmm.co.jp/litevideo/-/part/=/cid=jur00081/size=644_414/affi_id=saaaaaaya-990/",
-          "size_720_480": "https://www.dmm.co.jp/litevideo/-/part/=/cid=jur00081/size=720_480/affi_id=saaaaaaya-990/",
-          "pc_flag": 1,
-          "sp_flag": 1
-        },
-        "prices": {
-          "price": "500~",
-          "list_price": "500~",
-          "deliveries": {
-            "delivery": [
-              {
-                "type": "hd",
-                "price": "1680",
-                "list_price": "1680"
-              },
-              {
-                "type": "download",
-                "price": "1180",
-                "list_price": "1180"
-              },
-              {
-                "type": "stream",
-                "price": "500",
-                "list_price": "500"
-              },
-              {
-                "type": "iosdl",
-                "price": "1180",
-                "list_price": "1180"
-              },
-              {
-                "type": "androiddl",
-                "price": "1180",
-                "list_price": "1180"
-              }
-            ]
-          }
-        },
-        "date": "2026-06-05 00:00:53",
-        "iteminfo": {
-          "genre": [
-            {
-              "id": 6533,
-              "name": "ハイビジョン"
-            },
-            {
-              "id": 6548,
-              "name": "独占配信"
-            },
-            {
-              "id": 1014,
-              "name": "熟女"
-            },
-            {
-              "id": 2001,
-              "name": "巨乳"
-            },
-            {
-              "id": 1039,
-              "name": "人妻・主婦"
-            },
-            {
-              "id": 4111,
-              "name": "寝取り・寝取られ・NTR"
-            },
-            {
-              "id": 4025,
-              "name": "単体作品"
-            },
-            {
-              "id": 28,
-              "name": "羞恥"
-            }
-          ],
-          "series": [
-            {
-              "id": 4144797,
-              "name": "ヌードモデルNTR"
-            }
-          ],
-          "maker": [
-            {
-              "id": 2661,
-              "name": "マドンナ"
-            }
-          ],
-          "actress": [
-            {
-              "id": 1108498,
-              "name": "いち花",
-              "ruby": "いちか"
-            }
-          ],
-          "director": [
-            {
-              "id": 1443,
-              "name": "朝霧浄",
-              "ruby": "あさぎりじょう"
-            }
-          ],
-          "label": [
-            {
-              "id": 2931,
-              "name": "Madonna"
             }
           ]
         }
@@ -137991,13 +137843,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -138006,13 +137858,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -138158,13 +138010,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -138173,13 +138025,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -144108,23 +143960,23 @@
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
-              },
-              {
-                "type": "hd",
                 "price": "980",
                 "list_price": "980"
               },
               {
+                "type": "hd",
+                "price": "1270",
+                "list_price": "1270"
+              },
+              {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -144274,13 +144126,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -144289,13 +144141,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -145862,13 +145714,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -145877,13 +145729,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -147991,13 +147843,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -148006,13 +147858,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -151134,13 +150986,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -151149,13 +151001,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -153466,23 +153318,23 @@
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
-              },
-              {
-                "type": "hd",
                 "price": "980",
                 "list_price": "980"
               },
               {
+                "type": "hd",
+                "price": "1270",
+                "list_price": "1270"
+              },
+              {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -156828,13 +156680,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -156843,13 +156695,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -157515,6 +157367,168 @@
               "id": 101617,
               "name": "雷蔵",
               "ruby": "らいぞう"
+            }
+          ],
+          "label": [
+            {
+              "id": 2931,
+              "name": "Madonna"
+            }
+          ]
+        }
+      },
+      {
+        "service_code": "digital",
+        "service_name": "動画",
+        "floor_code": "videoa",
+        "floor_name": "ビデオ",
+        "category_name": "ビデオ (動画)",
+        "content_id": "jur00081",
+        "product_id": "jur00081",
+        "title": "ヌードモデルNTR 上司と羞恥に溺れた妻の衝撃的浮気映像 いち花",
+        "volume": "131",
+        "review": {
+          "count": 10,
+          "average": "4.50"
+        },
+        "URL": "https://video.dmm.co.jp/av/content/?id=jur00081",
+        "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Djur00081&af_id=saaaaaaya-990&ch=api",
+        "imageURL": {
+          "large": "https://pics.dmm.co.jp/digital/video/jur00081/jur00081pl.jpg",
+          "small": "https://pics.dmm.co.jp/digital/video/jur00081/jur00081ps.jpg",
+          "list": "https://pics.dmm.co.jp/digital/video/jur00081/jur00081pt.jpg"
+        },
+        "sampleImageURL": {
+          "sample_s": {
+            "image": [
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-1.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-2.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-3.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-4.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-5.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-6.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-7.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-8.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-9.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081-10.jpg"
+            ]
+          },
+          "sample_l": {
+            "image": [
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-1.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-2.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-3.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-4.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-5.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-6.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-7.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-8.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-9.jpg",
+              "https://pics.dmm.co.jp/digital/video/jur00081/jur00081jp-10.jpg"
+            ]
+          }
+        },
+        "sampleMovieURL": {
+          "size_476_306": "https://www.dmm.co.jp/litevideo/-/part/=/cid=jur00081/size=476_306/affi_id=saaaaaaya-990/",
+          "size_560_360": "https://www.dmm.co.jp/litevideo/-/part/=/cid=jur00081/size=560_360/affi_id=saaaaaaya-990/",
+          "size_644_414": "https://www.dmm.co.jp/litevideo/-/part/=/cid=jur00081/size=644_414/affi_id=saaaaaaya-990/",
+          "size_720_480": "https://www.dmm.co.jp/litevideo/-/part/=/cid=jur00081/size=720_480/affi_id=saaaaaaya-990/",
+          "pc_flag": 1,
+          "sp_flag": 1
+        },
+        "prices": {
+          "price": "500~",
+          "list_price": "500~",
+          "deliveries": {
+            "delivery": [
+              {
+                "type": "hd",
+                "price": "1680",
+                "list_price": "1680"
+              },
+              {
+                "type": "download",
+                "price": "1180",
+                "list_price": "1180"
+              },
+              {
+                "type": "stream",
+                "price": "500",
+                "list_price": "500"
+              },
+              {
+                "type": "iosdl",
+                "price": "1180",
+                "list_price": "1180"
+              },
+              {
+                "type": "androiddl",
+                "price": "1180",
+                "list_price": "1180"
+              }
+            ]
+          }
+        },
+        "date": "2026-06-05 00:00:53",
+        "iteminfo": {
+          "genre": [
+            {
+              "id": 6533,
+              "name": "ハイビジョン"
+            },
+            {
+              "id": 6548,
+              "name": "独占配信"
+            },
+            {
+              "id": 1014,
+              "name": "熟女"
+            },
+            {
+              "id": 2001,
+              "name": "巨乳"
+            },
+            {
+              "id": 1039,
+              "name": "人妻・主婦"
+            },
+            {
+              "id": 4111,
+              "name": "寝取り・寝取られ・NTR"
+            },
+            {
+              "id": 4025,
+              "name": "単体作品"
+            },
+            {
+              "id": 28,
+              "name": "羞恥"
+            }
+          ],
+          "series": [
+            {
+              "id": 4144797,
+              "name": "ヌードモデルNTR"
+            }
+          ],
+          "maker": [
+            {
+              "id": 2661,
+              "name": "マドンナ"
+            }
+          ],
+          "actress": [
+            {
+              "id": 1108498,
+              "name": "いち花",
+              "ruby": "いちか"
+            }
+          ],
+          "director": [
+            {
+              "id": 1443,
+              "name": "朝霧浄",
+              "ruby": "あさぎりじょう"
             }
           ],
           "label": [
@@ -158860,13 +158874,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -158875,13 +158889,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -159334,23 +159348,23 @@
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
-              },
-              {
-                "type": "hd",
                 "price": "980",
                 "list_price": "980"
               },
               {
+                "type": "hd",
+                "price": "1270",
+                "list_price": "1270"
+              },
+              {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -159497,18 +159511,18 @@
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -161309,13 +161323,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -161324,13 +161338,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -175919,13 +175933,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -175934,13 +175948,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -176427,13 +176441,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -176442,13 +176456,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -177419,13 +177433,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -177434,13 +177448,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -177746,13 +177760,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -177761,13 +177775,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -181393,13 +181407,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -181408,13 +181422,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -183224,13 +183238,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -183239,13 +183253,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -185116,13 +185130,13 @@
             "delivery": [
               {
                 "type": "hd",
-                "price": "980",
-                "list_price": "980"
+                "price": "1270",
+                "list_price": "1270"
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "stream",
@@ -185131,13 +185145,13 @@
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -185458,18 +185472,18 @@
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -189232,28 +189246,28 @@
           }
         },
         "prices": {
-          "price": "500~",
+          "price": "250~",
           "list_price": "500~",
           "deliveries": {
             "delivery": [
               {
                 "type": "8k",
-                "price": "1780",
+                "price": "890",
                 "list_price": "1780"
               },
               {
                 "type": "hd",
-                "price": "1280",
+                "price": "640",
                 "list_price": "1280"
               },
               {
                 "type": "download",
-                "price": "980",
+                "price": "490",
                 "list_price": "980"
               },
               {
                 "type": "rp",
-                "price": "500",
+                "price": "250",
                 "list_price": "500"
               }
             ]
@@ -189335,7 +189349,14 @@
               "name": "S1 VR"
             }
           ]
-        }
+        },
+        "campaign": [
+          {
+            "date_begin": "2026-12-18 10:10:00",
+            "date_end": "2026-12-21 09:59:59",
+            "title": "50％OFFキャンペーン"
+          }
+        ]
       },
       {
         "service_code": "digital",
@@ -189977,23 +189998,23 @@
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
-              },
-              {
-                "type": "hd",
                 "price": "980",
                 "list_price": "980"
               },
               {
+                "type": "hd",
+                "price": "1270",
+                "list_price": "1270"
+              },
+              {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -195782,23 +195803,23 @@
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
-              },
-              {
-                "type": "hd",
                 "price": "980",
                 "list_price": "980"
               },
               {
+                "type": "hd",
+                "price": "1270",
+                "list_price": "1270"
+              },
+              {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -196681,23 +196702,23 @@
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
-              },
-              {
-                "type": "hd",
                 "price": "980",
                 "list_price": "980"
               },
               {
+                "type": "hd",
+                "price": "1270",
+                "list_price": "1270"
+              },
+              {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
@@ -197355,23 +197376,23 @@
               },
               {
                 "type": "download",
-                "price": "590",
-                "list_price": "590"
-              },
-              {
-                "type": "hd",
                 "price": "980",
                 "list_price": "980"
               },
               {
+                "type": "hd",
+                "price": "1270",
+                "list_price": "1270"
+              },
+              {
                 "type": "iosdl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               },
               {
                 "type": "androiddl",
-                "price": "590",
-                "list_price": "590"
+                "price": "980",
+                "list_price": "980"
               }
             ]
           }
